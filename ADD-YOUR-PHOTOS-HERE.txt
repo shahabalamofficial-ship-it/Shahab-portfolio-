@@ -1,0 +1,1 @@
+Upload your own public photos into this folder, then reference them from index.html, e.g. assets/photos/profile.jpg
